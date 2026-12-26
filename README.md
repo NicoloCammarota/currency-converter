@@ -1,6 +1,6 @@
 # Currency Converter (CLI)
 
-Built as a portfolio pratice project.
+Built as a portfolio practice project.
 
 A simple Python command-line tool that converts an amount from one currency to another using live exchange rates.
 
